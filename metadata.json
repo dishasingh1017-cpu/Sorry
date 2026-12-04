@@ -1,0 +1,6 @@
+{
+  "name": "Sorry Manasvi",
+  "description": "An interactive apology card for Manasvi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

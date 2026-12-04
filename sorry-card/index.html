@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sorry Manasvi 💗</title>
+    <meta name="description" content="Tap to open 💌" />
+    <meta property="og:title" content="Sorry Manasvi 💗" />
+    <meta property="og:description" content="Tap to open 💌" />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Dancing+Script:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="stage">
+      <!-- Ambient background sparkles & floating hearts -->
+      <div class="ambient-layer" id="ambient-layer" aria-hidden="true"></div>
+
+      <!-- Floating celebration hearts layer (triggered at end of message) -->
+      <div class="rising-hearts-layer" id="rising-hearts-layer" aria-hidden="true"></div>
+
+      <!-- Corner Mute / Unmute Audio Button -->
+      <button
+        type="button"
+        id="mute-toggle"
+        class="mute-btn"
+        aria-label="Mute background music"
+        aria-pressed="false"
+        title="Mute / Unmute music"
+      >
+        <svg
+          class="icon-sound-on"
+          width="20"
+          height="20"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+          <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+          <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+        </svg>
+        <svg
+          class="icon-sound-off"
+          width="20"
+          height="20"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+          <line x1="23" y1="9" x2="17" y2="15"></line>
+          <line x1="17" y1="9" x2="23" y2="15"></line>
+        </svg>
+      </button>
+
+      <!-- 3D Flip Card Wrapper -->
+      <div class="card-perspective">
+        <div class="card" id="apology-card">
+          <!-- FRONT OF THE CARD -->
+          <section
+            class="card-face card-front"
+            id="card-front"
+            role="button"
+            tabindex="0"
+            aria-label="Tap to open apology card for Manasvi"
+          >
+            <div class="front-sparkles" id="front-sparkles" aria-hidden="true"></div>
+            <div class="front-hearts" id="front-hearts" aria-hidden="true"></div>
+
+            <div class="front-frame">
+              <div class="front-ornament" aria-hidden="true">
+                <span class="ornament-line"></span>
+                <span class="ornament-heart">♥</span>
+                <span class="ornament-line"></span>
+              </div>
+
+              <h1 class="front-title">Sorry Manasvi 💗</h1>
+
+              <p class="tap-hint">Tap to open 💌</p>
+            </div>
+          </section>
+
+          <!-- INSIDE OF THE CARD -->
+          <section class="card-face card-inside" id="card-inside" aria-label="Apology message">
+            <div class="paper-sheet" id="paper-sheet">
+              <div class="paper-header" aria-hidden="true">
+                <span class="paper-flourish">♥</span>
+              </div>
+
+              <div class="letter-body" id="letter-body">
+                <p class="letter-line" data-line="0">Manasvi, I am really sorry. Meri vajah se tumhe itni takleef hui, mai tumhe kabhi takleef nhi dena chahti.</p>
+                <p class="letter-line" data-line="1">Jitna pyar mai apni best friend se krti hun, utna hi tumse krti hun. Mujhe bahut guilty feel ho raha tha ki meri vajah se tum itni pareshan hui.</p>
+                <p class="letter-line" data-line="2">Sorry, mai kabhi tumhare intentions samajh nhi payi. Sorry, maine tumko jo kuch bhi kal bola.</p>
+                <p class="letter-line" data-line="3">Tum ye sab deserve nhi krti ho, aur mai tumhe kabhi chhod ke nhi jaungi. Mai khud nhi reh sakti tumhare bina.</p>
+                <p class="letter-line" data-line="4">Har cheez ke liye mujhe maaf kar do. Aur I love you so much 💗</p>
+              </div>
+
+              <div class="card-actions" id="card-actions">
+                <button type="button" class="close-btn" id="close-card-btn">
+                  Close card
+                </button>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <!-- Background Music Element (plays on card tap) -->
+      <audio id="bg-music" loop preload="none"></audio>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
